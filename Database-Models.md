@@ -4,7 +4,8 @@
 ### Categories:
 Reihenfolge: alphabetisch
 
-titel = Name der Kategorie
+titel = Name der Kategorie  
+
 color = Hintergrundfarbe der zugeordneten Notizen
 
 
