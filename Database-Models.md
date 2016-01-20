@@ -3,11 +3,11 @@
 ### Notes
 Reihenfolge: User kann Reihenfolge festlegen (Drag&Drop) oder nach Erstellungsdatum.  
 
-title: Titel der Notiz
-content: Inhalt / Text der Notiz
-startdate: Optionale Angabe; Wann ein Termin anfängt
-enddate: Optionale Angabe; Wann ein Termin endet
-categories: Optionale Angabe; Die Notiz kann Kategorien zugeordnet werden
+title: Titel der Notiz  
+content: Inhalt / Text der Notiz  
+startdate: Optionale Angabe; Wann ein Termin anfängt  
+enddate: Optionale Angabe; Wann ein Termin endet  
+categories: Optionale Angabe; Die Notiz kann Kategorien zugeordnet werden  
 
 
     {
