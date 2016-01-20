@@ -1,5 +1,16 @@
 # Database Models
 
+### Users
+- **Collection Name:** users
+- **Model:** user
+
+```javascript
+{
+    email : {string}, /** UNIQUE **/
+    password : {string},
+}
+```
+
 ### Notes
 Reihenfolge: User kann Reihenfolge festlegen (Drag&Drop) oder nach Erstellungsdatum.  
 
