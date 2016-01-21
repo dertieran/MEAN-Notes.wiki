@@ -18,18 +18,22 @@ title: Titel der Notiz
 content: Inhalt / Text der Notiz  
 startdate: Optionale Angabe; Wann ein Termin anfängt  
 enddate: Optionale Angabe; Wann ein Termin endet  
-categories: Optionale Angabe; Die Notiz kann Kategorien zugeordnet werden  
+categories: Optionale Angabe; Die Notiz kann Kategorien zugeordnet werden
+creationdate: Zeitstempel der Erstellung
+index: Sortierungsindex
 
-
+```JavaScript
     {
+        __id : {ObjectId} 
         title: {string}
         content: {string}
-        startdate: 
-        enddate: 
-        categories: 
-        //order or creationdate
+        startdate: {number}
+        enddate: {number}
+        categories: [{string}]
+        creationdate: {number}
+        index : [number]
     }
-
+```
 
 ### Categories
 Reihenfolge: alphabetisch
