@@ -12,6 +12,9 @@
 ```
 
 ### Notes
+- **Collection Name:** notes
+- **Model:** note
+
 Reihenfolge: User kann Reihenfolge festlegen (Drag&Drop) oder nach Erstellungsdatum.  
 
 title: Titel der Notiz  
@@ -36,6 +39,9 @@ index: Sortierungsindex
 ```
 
 ### Categories
+- **Collection Name:** categories
+- **Model:** categorie
+
 Reihenfolge: alphabetisch
 
 titel = Name der Kategorie  
