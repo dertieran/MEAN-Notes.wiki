@@ -34,7 +34,8 @@ index: Sortierungsindex
         enddate: {number}
         categories: [{string}]
         creationdate: {number}
-        index : [number]
+        index : [number],
+        user : {string}
     }
 ```
 
